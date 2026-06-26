@@ -1,0 +1,67 @@
+{
+  "transactions": [
+    {
+      "hash": "0xe0b79728bf2a6a364a7b500c3e98a3788d314f67d6ef323bce92313f84e4d8cf",
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x20beec5136fc76706e4c8659071b708409492beb",
+      "function": "mint(address)",
+      "arguments": [
+        "0x0fb30Fa73D7cac80122BAd4285664DE5dB25d6E0"
+      ],
+      "transaction": {
+        "from": "0x0fb30fa73d7cac80122bad4285664de5db25d6e0",
+        "to": "0x20beec5136fc76706e4c8659071b708409492beb",
+        "gas": "0x1fa3a",
+        "value": "0x0",
+        "input": "0x6a6278420000000000000000000000000fb30fa73d7cac80122bad4285664de5db25d6e0",
+        "nonce": "0x5",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [
+    {
+      "type": "0x2",
+      "status": "0x1",
+      "cumulativeGasUsed": "0x169099d",
+      "logs": [
+        {
+          "address": "0x20beec5136fc76706e4c8659071b708409492beb",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000000fb30fa73d7cac80122bad4285664de5db25d6e0",
+            "0x0000000000000000000000000000000000000000000000000000000000000001"
+          ],
+          "data": "0x",
+          "blockHash": "0x7c83c6e272fb1593235802fb60f903633182e84e6d27412ae43a5fae9600ad78",
+          "blockNumber": "0xa9ff7d",
+          "blockTimestamp": "0x6a3de764",
+          "transactionHash": "0xe0b79728bf2a6a364a7b500c3e98a3788d314f67d6ef323bce92313f84e4d8cf",
+          "transactionIndex": "0x90",
+          "logIndex": "0x409",
+          "removed": false
+        }
+      ],
+      "logsBloom": "0x00000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000800000000000000000000000040000000000000000000000100008000020000000000000040000000000000000000000000000020000000000000000000800000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000002000000000000000000000400000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000000000",
+      "transactionHash": "0xe0b79728bf2a6a364a7b500c3e98a3788d314f67d6ef323bce92313f84e4d8cf",
+      "transactionIndex": "0x90",
+      "blockHash": "0x7c83c6e272fb1593235802fb60f903633182e84e6d27412ae43a5fae9600ad78",
+      "blockNumber": "0xa9ff7d",
+      "gasUsed": "0x16e80",
+      "effectiveGasPrice": "0x4201906c",
+      "from": "0x0fb30fa73d7cac80122bad4285664de5db25d6e0",
+      "to": "0x20beec5136fc76706e4c8659071b708409492beb",
+      "contractAddress": null
+    }
+  ],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1782441830809,
+  "chain": 11155111,
+  "commit": "b329b66"
+}
